@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-label="Election milestone timeline">
+<rect width="920" height="430" fill="#08110b"/>
+<text x="56" y="38" fill="#e7f7ec" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1549 · Election Calendar BR — milestone timeline</text>
+<text x="56" y="60" fill="#8fb996" font-family="system-ui,sans-serif" font-size="13">Fictional demo · election 2026-10-04 · reference 2026-04-15 · offsets are configurable estimates, confirm official dates with TSE/TRE</text>
+<g font-family="system-ui,sans-serif">
+<line x1="56" y1="215" x2="880" y2="215" stroke="#2c4a34" stroke-width="6" stroke-linecap="round"/>
+<line x1="56" y1="215" x2="18.0" y2="215" stroke="#4ade80" stroke-width="6" stroke-linecap="round"/>
+<polygon points="18.0,185 10.0,169 26.0,169" fill="#facc15"/>
+<text x="18.0" y="161" fill="#facc15" font-size="12.5" font-weight="bold" text-anchor="middle">you are here · 2026-04-15</text>
+<line x1="87.7" y1="215" x2="87.7" y2="155" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="87.7" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="81.7" y="129" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="start">Registration / transfer closing</text>
+<text x="81.7" y="151" fill="#8fb996" font-size="12" text-anchor="start">2026-05-07 · -150d</text>
+<line x1="182.8" y1="215" x2="182.8" y2="273" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="182.8" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="182.8" y="289" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Check registration status</text>
+<text x="182.8" y="311" fill="#8fb996" font-size="12" text-anchor="middle">2026-06-06 · -120d</text>
+<line x1="404.6" y1="215" x2="404.6" y2="155" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="404.6" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="404.6" y="129" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Campaign period starts</text>
+<text x="404.6" y="151" fill="#8fb996" font-size="12" text-anchor="middle">2026-08-15 · -50d</text>
+<line x1="468.0" y1="215" x2="468.0" y2="273" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="468.0" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="468.0" y="289" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Confirm polling place</text>
+<text x="468.0" y="311" fill="#8fb996" font-size="12" text-anchor="middle">2026-09-04 · -30d</text>
+<line x1="540.9" y1="215" x2="540.9" y2="155" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="540.9" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="540.9" y="129" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Travel / absence plan</text>
+<text x="540.9" y="151" fill="#8fb996" font-size="12" text-anchor="middle">2026-09-27 · -7d</text>
+<line x1="563.1" y1="215" x2="563.1" y2="273" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="563.1" cy="215" r="13" fill="#0a140d" stroke="#4ade80" stroke-width="4"/>
+<circle cx="563.1" cy="215" r="4.5" fill="#4ade80"/>
+<text x="563.1" y="289" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Election day (1st round)</text>
+<text x="563.1" y="311" fill="#8fb996" font-size="12" text-anchor="middle">2026-10-04 · +0d</text>
+<line x1="629.6" y1="215" x2="629.6" y2="155" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="629.6" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="629.6" y="129" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="middle">Possible second round</text>
+<text x="629.6" y="151" fill="#8fb996" font-size="12" text-anchor="middle">2026-10-25 · +21d</text>
+<line x1="753.2" y1="215" x2="753.2" y2="273" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="753.2" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="759.2" y="289" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="end">Absence justification window ends</text>
+<text x="759.2" y="311" fill="#8fb996" font-size="12" text-anchor="end">2026-12-03 · +60d</text>
+<line x1="848.3" y1="215" x2="848.3" y2="155" stroke="#2c4a34" stroke-width="2"/>
+<circle cx="848.3" cy="215" r="8" fill="#0a140d" stroke="#a7f3c9" stroke-width="4"/>
+
+<text x="854.3" y="129" fill="#e7f7ec" font-size="12.5" font-weight="bold" text-anchor="end">Regularize pending issues</text>
+<text x="854.3" y="151" fill="#8fb996" font-size="12" text-anchor="end">2027-01-02 · +90d</text>
+<text x="56" y="406" fill="#8fb996" font-size="12.5">Document readiness 50% · next: registration-close in 22 day(s) · estimates only — not a substitute for TSE/TRE/cartório eleitoral</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1549 Election Calendar BR logo">
+  <rect width="256" height="256" rx="52" fill="#08110b"/>
+  <circle cx="128" cy="128" r="86" fill="none" stroke="#26502f" stroke-width="6"/>
+  <path d="M128 42 A86 86 0 0 1 202 85" fill="none" stroke="#4ade80" stroke-width="22" stroke-linecap="round"/>
+  <path d="M214 128 A86 86 0 0 1 171 202" fill="none" stroke="#22c55e" stroke-width="22" stroke-linecap="round"/>
+  <path d="M128 214 A86 86 0 0 1 54 171" fill="none" stroke="#16a34a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M42 128 A86 86 0 0 1 85 54" fill="none" stroke="#86efac" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="46" fill="#0a1a0f" stroke="#26502f" stroke-width="4"/>
+  <path d="M104 128 l17 17 l32 -36" fill="none" stroke="#4ade80" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="202" cy="85" r="9" fill="#facc15"/>
+</svg>
